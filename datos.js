@@ -12,7 +12,7 @@ const D=[
 ["EDGE Group (web corporativa y ADASI)","Emiratos","Defensa / Autónomos","Filial ADASI en Sweihan, Abu Dabi","https://edgegroup.ae",1],
 ["Microavia","Emiratos","Fabricante (Dubai Silicon Oasis)","Ingeniería, técnico, operaciones","https://microavia.com",0],
 ["Tawazun Economic Council","Emiratos","Defensa / Industria","Programas industriales de defensa","https://tawazun.ae",0],
-["Hemav","España","Operadora / Servicios","Piloto-técnico, inspección","https://hemav.com",0],
+["Hemav","España","Operadora / Servicios","Ahora LAYERS (predicción de cosechas, sede Barcelona) · candidatura abierta en careers@hemav.com","https://layerscrop.com/en/careers",1],
 ["Aerotools","España","Operadora","Piloto-técnico, topografía","https://aerotools.es",0],
 ["Atmos UAV","España","Fabricante","Integración, soporte técnico","https://atmosuav.com",0],
 ["Aerocamaras","España","Operadora / Audiovisual","Piloto, audiovisual","https://aerocamaras.es",0],
@@ -452,10 +452,13 @@ const D=[
 ["Twentyfour Industries", "Alemania", "Fabricante / Defensa", "Múnich (origen Luxemburgo) · vacantes de Drone Flight Instructor / UAS Training Specialist y FPV Drone Demonstration Manager (Múnich o remoto)", "https://twentyfour-industries.jobs.personio.com/", 1],
 ["Alta Ares", "Francia", "Defensa / Robótica / IA", "Francia · drones interceptores antidrón con IA (ronda de 50 M€); ahora sin vacantes, revisar su página", "https://apply.workable.com/alta-ares/", 1],
 ["Scout AI", "EE. UU.", "Defensa / Robótica / IA", "Paso Robles (California) · Drone Operator 30-50 $/h; pide Part 107 y ser U.S. person", "https://job-boards.greenhouse.io/scoutai/jobs/5249407008", 1],
+["Skyflow", "Alemania", "Seguridad pública / Operadora / Servicios", "Bensheim · drones automáticos para centros de bomberos y emergencias; vacante Drone Pilot / UAV Operator (turnos, alemán fluido)", "https://flyskyflow.com", 1],
+["Dronamics", "Bulgaria", "Logística / Fabricante", "Sofía · drones de carga de largo alcance; puestos de Remote Pilot (piden CPL) e ingeniería", "https://careers.dronamics.com", 0],
+["FuVeX", "España", "Fabricante / Energía / Infraestructuras", "Drones de ala fija con IA para inspección de redes eléctricas (ronda de 3 M€ en 2026)", "https://fuvex.es", 0],
 /*@@D@@*/
 ];
 /*@@BARRIDO-INICIO@@*/
-const BARRIDO={ultimo:"2026-12-01T05:39",siguiente:"2026-12-07"};
+const BARRIDO={ultimo:"2026-12-14T07:56",siguiente:"2026-12-21"};
 const LOG=[
 {f:"2026-12-01",t:"NUEVO",n:"Aertec",p:"España",u:"https://jobs.aertecsolutions.com/"},
 {f:"2026-12-01",t:"NUEVO",n:"Vig-Sec Drone",p:"España",u:"https://www.vigsecdrone.com/"},
@@ -463,12 +466,18 @@ const LOG=[
 {f:"2026-12-01",t:"NUEVO",n:"Alta Ares",p:"Francia",u:"https://apply.workable.com/alta-ares/"},
 {f:"2026-12-01",t:"NUEVO",n:"Scout AI",p:"EE. UU.",u:"https://job-boards.greenhouse.io/scoutai/jobs/5249407008"},
 {f:"2026-12-01",t:"OFERTA",n:"Skyports Drone Services",p:"Reino Unido",u:"https://ats.rippling.com/skyportsdeliveries-limited/jobs"},
+{f:"2026-12-14",t:"NUEVO",n:"Skyflow",p:"Alemania",u:"https://flyskyflow.com"},
+{f:"2026-12-14",t:"NUEVO",n:"Dronamics",p:"Bulgaria",u:"https://careers.dronamics.com"},
+{f:"2026-12-14",t:"NUEVO",n:"FuVeX",p:"España",u:"https://fuvex.es"},
+{f:"2026-12-14",t:"ACTUALIZADO",n:"Hemav",p:"España",u:"https://layerscrop.com/en/careers"},
+{f:"2026-12-14",t:"OFERTA",n:"Skyflow",p:"Alemania",u:"https://talent.seedcamp.com/companies/skyflow-2-83beadca-8978-4b8c-a087-2767f6ed9671/jobs/92483903-drone-pilot-uav-operator-m-f-d"},
 /*@@LOG@@*/
 ];
 const OFERTAS={
-"Skyports Drone Services":{f:"2026-12-01",u:"https://ats.rippling.com/skyportsdeliveries-limited/jobs",p:"Vacantes de operaciones con drones"},
+"Skyports Drone Services":{f:"2026-12-14",u:"https://ats.rippling.com/skyportsdeliveries-limited/jobs",p:"Remote Pilot / Drone Hub Operator (Reino Unido, Alemania, Australia, Singapur)"},
 "Twentyfour Industries":{f:"2026-12-01",u:"https://twentyfour-industries.jobs.personio.com/",p:"Drone Flight Instructor / FPV Demonstration Manager"},
 "Scout AI":{f:"2026-12-01",u:"https://job-boards.greenhouse.io/scoutai/jobs/5249407008",p:"Drone Operator"},
+"Skyflow":{f:"2026-12-14",u:"https://talent.seedcamp.com/companies/skyflow-2-83beadca-8978-4b8c-a087-2767f6ed9671/jobs/92483903-drone-pilot-uav-operator-m-f-d",p:"Drone Pilot / UAV Operator (Bensheim)"},
 /*@@OFERTAS@@*/
 };
 /*@@BARRIDO-FIN@@*/
